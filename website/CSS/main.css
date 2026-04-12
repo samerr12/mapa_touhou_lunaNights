@@ -1,0 +1,19 @@
+.logo_image {
+    height: 50px;
+    cursor: pointer;
+}
+.head_links {
+    color: white;
+    cursor: pointer;
+}
+    .BG_grid-container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+        .BG_grid-line {
+            height: 7vw;
+            background-color: white;
+            border: 3px solid rgb(216, 216, 216);
+            border-bottom: 0;
+            border-right: 0;
+        }
